@@ -17,3 +17,21 @@ Then run:
 ```bash
 bundle install
 ```
+
+## Initialization
+
+From the root of the host application, run:
+
+```bash
+bundle exec sloop-dev init
+```
+
+This copies the shared Guard and RSpec templates:
+
+- `Guardfile`
+- `.rspec`
+- `.rubocop.yml`
+- `spec/rails_helper.rb`
+- `spec/spec_helper.rb`
+
+Existing files are not overwritten.
