@@ -26,12 +26,12 @@ From the root of the host application, run:
 bundle exec sloop-dev init
 ```
 
-This copies the shared Guard and RSpec templates:
+This copies the shared Guard and RSpec templates and runs `rubocop --auto-gen-config`:
 
 - `Guardfile`
 - `.rspec`
-- `.rubocop.yml`
 - `spec/rails_helper.rb`
 - `spec/spec_helper.rb`
+- `spec/support/`
 
-Existing files are not overwritten.
+Existing template files are overwritten with the shared templates. RuboCop uses the host application's existing `.rubocop.yml` to generate its TODO configuration.
