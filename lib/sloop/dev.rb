@@ -2,7 +2,7 @@
 
 require_relative "dev/version"
 require "faker"
-require "web_console"
+require "web_console" if defined?(Rails) && Rails.env.development?
 require_relative "dev/cli"
 
 module Sloop
